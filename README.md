@@ -1,2 +1,13 @@
-# portswigger-lab-solutions
-My solutions and notes for PortSwigger Web Security Academy labs (IDOR, XSS, SQLi etc.)
+# PortSwigger Labs
+
+This repository contains my solutions for PortSwigger Web Security Academy labs.
+
+## Topics
+- IDOR
+- XSS
+- SQL Injection
+- CSRF
+- IDOR
+- JWT
+- File Upload Vulnerabilities
+- SSRF
